@@ -1,0 +1,29 @@
+[
+  {
+    "type": "text",
+    "label": "Full Name",
+    "hint": "Enter your full name",
+    "required": true
+  },
+  {
+    "type": "text",
+    "label": "Email",
+    "hint": "Enter your email",
+    "required": true
+  },
+  {
+    "type": "dropdown",
+    "label": "Gender",
+    "options": ["Male", "Female", "Other"],
+    "required": true
+  },
+  {
+    "type": "checkbox",
+    "label": "Accept Terms & Conditions",
+    "required": true
+  },
+  {
+    "type": "button",
+    "label": "Submit"
+  }
+]
